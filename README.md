@@ -6,9 +6,9 @@ Cosmos adds 512 real optical galaxy images at catalogue-based directions, plus a
 
 ## Current build
 
-**1.2.0 RC2** — successfully tested on the developer's VR installation. Further hardware, flat-screen and clean-install validation is welcome. This is an independent visual add-on, not an official Frontier product.
+**1.2.0 RC2 — public release candidate** — successfully tested on the developer's VR installation. The public ZIP updates the documentation and credits only; the installer, shaders and textures are byte-identical to the tested build. Further hardware, flat-screen and clean-install validation is welcome. This is an independent visual add-on, not an official Frontier product.
 
-Use the versioned installer ZIP from [Releases](../../releases), rather than GitHub's automatically generated source archive.
+**[Download the public Windows release](../../releases/tag/v1.2.0-rc2)** — choose `ED_DeepSky_Cosmos_1.2.0_RC2_Public.zip`, not GitHub's automatically generated source archive.
 
 ## Installation
 
@@ -38,11 +38,15 @@ Your chosen mode, density and enabled state persist on normal game exit. Lower d
 
 The 512 photographed galaxies use real Pan-STARRS1, DESI Legacy Imaging Surveys and DSS2 optical survey cutouts at catalogue-based sky positions. The optional 1,000 faint galaxies are procedural representations of catalogue entries rather than individual photographs. Contrast is enhanced for visibility; the sky is referenced to the Solar neighbourhood and does not model far-travel parallax.
 
-The full installer contains the survey provenance, original catalogue, credits, data licenses, textures and validation information. See [CREDITS](src/CREDITS.txt). Survey and catalogue data remain subject to their own terms; the code and original assets are distinct from third-party data. The repository is initially private pending the final public redistribution and code-license review.
+The full installer contains the survey provenance, original catalogue, credits, data licenses, textures and validation information. See [CREDITS](src/CREDITS.txt). Survey and catalogue data remain subject to their own terms; the code and original assets are distinct from third-party data. The original code has not been given a separate general-purpose open-source license. The mod is free for noncommercial gameplay; third-party data retain their respective attribution, share-alike and other conditions.
+
+**Image credits:** Pan-STARRS1 Science Consortium / MAST / STScI; [Legacy Surveys / D. Lang (Perimeter Institute)](https://www.legacysurvey.org/acknowledgment/); Digitized Sky Survey / STScI / NASA and plate rights holders; HiPS and cutouts: CDS / CNRS / Université de Strasbourg, T. Boch (CDS). Catalogue: [OpenNGC / Mattia Verga](https://github.com/mattiaverga/OpenNGC). The DSS-derived imagery is provided under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); keep the entire credit and provenance documentation with the atlas.
+
+Cosmos is an unofficial cosmetic add-on; no Frontier endorsement or guarantee of compatibility is implied. Review the [Frontier terms](https://www.frontier.co.uk/legal/eula) when using third-party graphics hooks.
 
 ## Repository layout
 
-- `src/`: installer source, rendering shaders, configuration and build/validation scripts. Binary atlas and catalogue/provenance files are included in the exact versioned release archive, not in this source-only tree.
+- `src/`: installer source, rendering shaders, configuration and build/validation scripts. Binary atlas and catalogue/provenance files are included in the versioned release archive, not in this source-only tree.
 - Releases: complete tested Windows installer ZIP.
 
 For bug reports, include the Cosmos version, whether you use VR or a monitor, GPU, other graphics mods, and the behavior of the four hotkeys. Do not post personal paths or private logs without checking them first.
