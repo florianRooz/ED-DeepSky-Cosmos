@@ -3,6 +3,9 @@ ED DEEP SKY — COSMOS
 =============================================
 A standalone visual add-on for an existing compatible EDHM/3DMigoto hook.
 512 real optical galaxy images, plus 1000 small catalogue-based galaxies.
+Image credits: PS1 Science Consortium / MAST / STScI;
+Legacy Surveys / D. Lang (Perimeter Institute); DSS / STScI / NASA;
+CDS / CNRS / Universite de Strasbourg. Full credits: CREDITS.txt.
 No original stars, Milky Way, built-in galaxies, HUD or game DLL replaced.
 Works independently of Reactive Cockpit. EDHM or a compatible hook is
 required; this package does not install a graphics injector.
@@ -50,7 +53,7 @@ manual file editing is needed. A forced termination/crash may lose
 unsaved settings; changing the active hook/config include path can also
 change the persistence namespace. Do not wipe shared user settings.
 
-TEST THIS RELEASE CANDIDATE
+TESTING AND TROUBLESHOOTING
 The existing 512 showcase banks and 1000 showcase smudge shader/texture
 are byte-identical to the successful private VR test. The additional
 real-size bank variants use the same bounded 128-galaxy rendering path.
@@ -98,7 +101,8 @@ CREDITS AND RELEASE STATUS
 See CREDITS.txt, catalogue.json, smudge_catalogue.json, provenance.json
 and source/source_catalogue for full source IDs/attribution. Source
 cutout URLs and WCS are recorded in provenance.json. All survey data
-license obligations remain in force. Noncommercial release candidate;
-review full survey acknowledgements and applicable reuse terms and
-Frontier's mod policy/permissions before public distribution.
-This is not yet a broadly tested public release. See VALIDATION.json.
+license obligations remain in force. Free noncommercial public release candidate. Read CREDITS.txt and
+observe the applicable third-party terms. Not endorsed by Frontier.
+RC2 was tested successfully on the developer's VR setup; wider hardware
+and clean-install validation is still welcome. See VALIDATION.json for
+the original offline checks. The public ZIP updates documentation only.
