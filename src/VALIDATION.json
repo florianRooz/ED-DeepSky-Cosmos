@@ -1,0 +1,29 @@
+{
+  "galaxy_counts": [
+    128,
+    256,
+    512,
+    1512
+  ],
+  "photo_targets": 512,
+  "smudge_targets": 1000,
+  "texture_bytes": 45640320,
+  "maximum_shader_bytes": 54079,
+  "checks": [
+    "all payload hashes",
+    "all previously proven 512 photo and smudge assets byte-identical",
+    "all real-scale bank positions/scales and tile indices",
+    "16 control states and 64 key transitions (modelled)",
+    "all shader and texture references resolve",
+    "legacy hashes match previous packages"
+  ],
+  "not_tested": [
+    "Windows PowerShell setup execution and compiler",
+    "live Elite startup with 10 small shader variants",
+    "actual persistence across game restart",
+    "live real-size and all-density VR test",
+    "compatibility with setups other than tested hook",
+    "Actual RC2 Windows process exit-status handling; tested on user PC next."
+  ],
+  "rc2_change": "Uses a directly owned compiler process, validates actual exit status and unique success token, and retains per-shader timeout. All 16 installed payload files are byte-identical to RC1."
+}

@@ -1,0 +1,62 @@
+ED DEEP SKY COSMOS 1.2.0 RC2 — DATA ATTRIBUTION AND LICENSE NOTES
+
+The package is a noncommercial release candidate incorporating
+scientific catalogue data and public astronomical image cutouts. No
+proprietary game artwork or extracted game shaders are distributed.
+
+GALAXY CATALOGUE
+OpenNGC, Mattia Verga: https://github.com/mattiaverga/OpenNGC
+https://github.com/mattiaverga/OpenNGC/blob/master/database_files/NGC.csv
+OpenNGC is available under CC BY-SA 4.0; the included OpenNGC-derived
+catalogue data/subset and original source catalogue retain that license.
+https://creativecommons.org/licenses/by-sa/4.0/
+The subset adds selection, texture tile and display-scale metadata;
+original source IDs and catalogue values are retained. The 1,000 smudge candidates are based on the same OpenNGC catalogue, represented by approximate neutral procedural point-spread functions rather than real cutouts. The eight earlier
+entries use SIMBAD (CDS) and IGN Sky Atlas 2020 as recorded per entry.
+OpenNGC acknowledges NED (NASA/IPAC Extragalactic Database),
+SIMBAD, HyperLEDA and the other original data sources listed in its
+repository. Source catalogue SHA256 is recorded in catalogue.json.
+
+OPTICAL IMAGERY
+All image cutouts were obtained through the CDS hips2fits service:
+https://alasky.cds.unistra.fr/hips-image-services/hips2fits
+HiPS provider: CNRS / Universite de Strasbourg; creator: Boch T. (CDS).
+Per-image exact survey ID, WCS, source URL, digest and retrieval time
+are in provenance.json. Previous damaged cutouts were removed or replaced; exact provenance for each used source is retained.
+Processing: robust black-point subtraction, soft galaxy masks,
+display contrast/saturation normalization, tile arrangement and mips.
+Subject to respective source licenses; not calibrated scientific radiance.
+
+Pan-STARRS1 DR1 color (i, r, g):
+University of Hawai'i Institute for Astronomy, Pan-STARRS1 Science
+Consortium, and STScI/MAST.
+https://outerspace.stsci.edu/spaces/PANSTARRS/overview
+Acknowledgements: https://ipp.ifa.hawaii.edu/
+License/data use: https://registry.opendata.aws/mast-panstarrs/
+CDS HiPS DOI: 10.26093/cds/aladin/598a-0e
+HiPS database license as listed in CDS metadata: ODbL 1.0.
+https://opendatacommons.org/licenses/odbl/1-0/
+
+DESI Legacy Imaging Surveys DR10 color (g,r,i,z):
+https://www.legacysurvey.org/
+CDS HiPS DOI: 10.26093/cds/aladin/k3kq-9e
+HiPS license as listed in CDS metadata: ODbL 1.0.
+Credit the Legacy Surveys collaborations and their observatories;
+see https://www.legacysurvey.org/acknowledgment/ for full acknowledgements.
+
+Digitized Sky Survey (DSS2 color):
+Digitized Sky Survey — STScI/NASA, colored & HEALPixed by CDS.
+CDS HiPS DOI: 10.26093/cds/aladin/ht9n-7r
+DSS is not public domain; MAST specifies CC BY-NC-SA 4.0 for DSS data
+and derived products for scientific, educational and nonprofit use.
+https://archive.stsci.edu/publishing/data-use
+https://archive.stsci.edu/dss/copyright.html
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+This includes plate copyrights from the UK Schmidt/Anglo-Australian
+Observatory, Caltech/Palomar, and AURA/STScI as applicable. DSS images
+and their modified versions retain the CC BY-NC-SA 4.0 conditions.
+The combined derived atlas is provided for non-commercial use; preserve
+all above data attributions and license terms, and do not monetize it.
+Before public distribution review all full survey acknowledgements,
+data/database obligations, and Frontier's mod policy/permissions. The
+original rendering code is separate from survey and catalogue data.

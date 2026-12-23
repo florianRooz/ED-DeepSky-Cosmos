@@ -1,0 +1,21 @@
+{
+  "version": "1.2.0 RC2",
+  "files": {
+    "DeepSkyCatalogue.ini": "7a2cf32e2e7a52fc92b86a5809a9e8dbcb48a0375dfb6389094d22632bf2e84d",
+    "bank_2.dds": "39b3e7cbe94a1270a651d317118394f9c1b0919335e96f06bfa91db41b61d174",
+    "bank_2.hlsl": "f36da66ccc7fbb0da5cccbeba1c1cb30f458d0a40fe8f2e7542e3ba9f8b6b161",
+    "bank_2_real.hlsl": "ad4a1bd6a8b1288a9dabe194d861e89823d8e52d692dd64521d558c2c37edc55",
+    "bank_3.dds": "e7f679fb01809a58b19472470d7ada0b6940145d467dce6154a414a14e54cf69",
+    "bank_3.hlsl": "5b753371508aa35f26250942c2c07555adea756aead6fd395a51072414678543",
+    "bank_3_real.hlsl": "952511a1b40a723cb50a284d4f55ab9bc1d8af7d4ad9d6a46eaa1d86f5e96fcb",
+    "bank_4.dds": "f6f883d5345a1f0ad6ea8572fb198c0bcd73a44fcb19300cf95ea94c660ff3d3",
+    "bank_4.hlsl": "6839c5f2c1d1bae46af815006d2c107aeef00f5cbddc2cca8339c97a5d809172",
+    "bank_4_real.hlsl": "52aa49df36ac26bcabd83f7353b572e903bd9b960623b2bf5e8009e34088a944",
+    "real_scale.hlsl": "4dd3ae417d99725ef03567e9fff24dc9ed6d56f358b790e73030b45585aa7f5d",
+    "showcase.hlsl": "53142dd92b2088ac51ea9980ef11da9949469ba8c1e1dcd21e828e7ce3bf97f4",
+    "smudge_data.dds": "ba1dd81341bd4574511524aea95bb60f57a273d2387741975650375bf0f062be",
+    "smudge_real.hlsl": "9166094f8d7b04a3449eb6d856a4a12ba56cc598408295b75a362363a5897a06",
+    "smudge_showcase.hlsl": "74a1cc26e3d246ca153130ee04ad61aea6e0a888f1dd57550fda11d6e3b8b08b",
+    "survey_atlas.dds": "1055799474fa39691d32d9e996e1d229d77d17d572228769fe9eb92829cb018c"
+  }
+}
